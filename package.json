@@ -1,0 +1,13 @@
+{
+  "name": "image-optimizer-tool",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "optimize": "node scripts/optimize.mjs",
+    "clean": "node scripts/clean.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}
